@@ -25,8 +25,8 @@ body {
 .outline p:last-child { margin-bottom:0; }
 .outline strong { font-weight:700; }
 .dim { color:var(--dim); }
+.clock { font-variant-numeric: tabular-nums; }
 
-/* 打字机 */
 .echo {
   display:inline-block; overflow:hidden; white-space:nowrap;
   width:0; margin-left:.5ch; vertical-align:bottom;
@@ -34,14 +34,12 @@ body {
 @keyframes type { to { width:var(--w, 0); } }
 @keyframes fade { to { opacity:1; } }
 
-/* 光标 */
 @keyframes hold { from,to { opacity:1; } }
 .tcw { opacity:0; }
 .tcw .c { color:var(--ps); margin-left:.1ch; animation:blink 1.06s step-end infinite; }
 .final-caret { color:var(--ps); margin-left:.3ch; opacity:0; }
 @keyframes blink { 0%,49% { opacity:1; } 50%,100% { opacity:0; } }
 
-/* 底部署名 */
 .credit {
   position:fixed; left:0; right:0; bottom:12px;
   display:flex; align-items:center; justify-content:center; gap:6px;

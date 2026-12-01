@@ -1,0 +1,202 @@
+<!doctype html><html lang=zh-CN><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><title>增加装备页面 — 吐司气泡</title><meta name=description content="记录老伙伴们📱"><script>(function(){var t=document.documentElement,e=localStorage.getItem("theme")||"auto",n=window.matchMedia("(prefers-color-scheme: dark)").matches;t.dataset.mode=e,t.dataset.theme=e==="auto"?n?"dark":"light":e})()</script><link rel=preconnect href=https://ik.imagekit.io crossorigin><link rel=stylesheet href="https://ik.imagekit.io/xlccwwjep/ASCH-VF/result.css?updatedAt=1742984359007"><link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css referrerpolicy=no-referrer><link rel=stylesheet href=https://unpkg.com/@waline/client@v3/dist/waline.css><link rel=stylesheet href=/css/main.min.66e9c211fa65a8f84b5136688d99c175a38624fb6792cf89a0e7ba5a84e06ded.css integrity="sha256-ZunCEfplqPhLUTZojZnBdaOGJPtnks+JoOe6WoTgbe0="><link rel=stylesheet href=/css/chroma.min.f9f4ab3b23ec9a7bdd66423afab09ac4b6ccfaa35a0eb74153af733711ed0f2b.css integrity="sha256-+fSrOyPsmnvdZkI6+rCaxLbM+qNaDrdBU69zNxHtDys="><script src=https://unpkg.com/msemoji@1.1.2/dist/msemoji.min.js defer></script></head><body><header class=nav id=nav><div class=nav-inner><a class=logo href=/ aria-label=吐司气泡><span class=dot></span><span>吐司气泡</span></a><nav class=nav-links aria-label=主导航><a href=/categories/>分类</a>
+<a href=/tags/>标签</a>
+<a href=/archives/>归档</a>
+<a href=/friends/>友链</a></nav><button class=search-btn id=searchBtn aria-label=搜索文章 title="搜索文章（Ctrl + K）">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+</button>
+<button class=theme-btn id=themeBtn aria-label=切换主题 title="切换主题：亮色 / 深色 / 跟随设备">
+<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+<svg class="icon-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="15" height="11" rx="1.8"/><path d="M7 19h6m-3-4v4"/><rect x="16.5" y="9" width="5" height="9" rx="1.4"/></svg>
+</button>
+<button class=menu-toggle id=menuBtn aria-label=打开菜单 aria-expanded=false aria-controls=mobileMenu>
+<span></span><span></span></button></div></header><nav class=mobile-menu id=mobileMenu aria-label=主导航><a href=/categories/>分类</a>
+<a href=/tags/>标签</a>
+<a href=/archives/>归档</a>
+<a href=/friends/>友链</a></nav><div class=search-overlay id=searchOverlay hidden><div class=search-panel role=dialog aria-modal=true aria-label=搜索文章><div class=search-field><svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id=searchInput type=text placeholder=搜索文章… autocomplete=off spellcheck=false aria-label=搜索关键词>
+<kbd class=search-kbd>ESC</kbd></div><div class=search-body id=searchBody><div class=search-placeholder><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><p>输入关键词开始搜索</p></div></div><div class=search-foot><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+<span><kbd>↵</kbd> 打开</span>
+<span><kbd>ESC</kbd> 关闭</span>
+<a class=search-brand href=https://fusejs.io target=_blank rel=noopener title="Search by Fuse.js"><img src=/img/fuse-logo.png alt width=12 height=12 loading=lazy>
+<span>Search by Fuse.js</span></a></div></div></div><main><nav class=art-toc aria-label=目录><div class=art-toc-title>On this page</div><div class=art-toc-list id=tocList><span class=toc-ind id=tocInd></span></div></nav><div class=wrap><article class=article><div class="meta reveal"><a class=tag href=/categories/%E6%90%9E%E7%82%B9%E5%95%A5/>搞点啥</a>
+<time datetime=2025-03-27>2025.03.27</time>
+<span class=sep></span>
+<span>4 分钟阅读</span>
+<span class=sep></span>
+<span class=meta-updated>更新于 2025.06.30</span></div><h1 class=reveal>增加装备页面</h1><aside class="stale-notice reveal" role=note><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3h.01"/></svg>
+<span>这篇文章最后修改于 25年6月30日 星期一，部分内容可能已经不适用，如有疑问可联系作者。</span></aside><p class="lead reveal" style=--i:1>记录老伙伴们📱</p><div class=content><blockquote><p>2025 年 6 月 30 日更新<br>将 devices.html 移到 layouts 目录下</p></blockquote><h2 id=引言>引言</h2><p>喜欢博主<a href=# class="link-ext link-guard" data-lge=aHR0cHM6Ly9ibG9nLnpoaGVvLmNvbS9lcXVpcG1lbnQv data-domain=blog.zhheo.com rel="noopener nofollow">@张洪Heo</a>博客的我的装备页，也为了丰富下当前网站，模仿着主题的友链模板进行修改，在 Fixit 上也增加了<del>相同</del>类似的装备展示页。如果有想法直接修改 device.html 文件，不会的问 [Deepseek]^(这玩意可真好用啊，比搜索引擎快得多)。<br>演示地址: <a href=/devices>装备</a></p><h2 id=目录文件树>目录文件树</h2><div class=highlight title=文件树状图><pre tabindex=0><code>根目录
+│
+├── content
+│   └── devices.md          # 内容文档
+├── data
+│   └── devices.yml         # 数据配置
+├── layouts
+│       └── devices.html    # 页面模板
+└── static
+    └── devices             # 存放设备图片本地文件夹</code></pre></div><h2 id=创建页面模板>创建页面模板</h2><p>代码中我增加了如果没填设备图片链接的话，就用默认图片展位。默认图片下载链接放在文章尾部，下载后放到 <code>static/devices</code> 文件夹内即可（就是放设备图的位置）。</p><p>代码中有价格的元素，若在数据文件中填写参数就显示，不填就不显示。</p><div class=highlight title=layout/page/devices.html><pre tabindex=0 class=chroma><code class=language-html data-lang=html><span class=line><span class=cl>{{- define &#34;title&#34; -}}
+</span></span><span class=line><span class=cl>{{- cond (.Param &#34;capitalizeTitles&#34;) (title .Title) .Title -}}
+</span></span><span class=line><span class=cl>{{- if .Site.Params.withSiteTitle }} {{ .Site.Params.titleDelimiter }} {{ .Site.Title }}{{- end -}}
+</span></span><span class=line><span class=cl>{{- end -}}
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>{{- define &#34;content&#34; -}}
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>{{- $params := partial &#34;function/params.html&#34; -}}
+</span></span><span class=line><span class=cl><span class=p>&lt;</span><span class=nt>article</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;page single special&#34;</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>    <span class=p>&lt;</span><span class=nt>div</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;header&#34;</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>        {{- /* Title */ -}}
+</span></span><span class=line><span class=cl>        <span class=p>&lt;</span><span class=nt>h1</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;single-title animate__animated animate__pulse animate__faster&#34;</span><span class=p>&gt;</span>{{- cond (.Param
+</span></span><span class=line><span class=cl>            &#34;capitalizeTitles&#34;) (title .Title) .Title -}}<span class=p>&lt;/</span><span class=nt>h1</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>        {{- /* Subtitle */ -}}
+</span></span><span class=line><span class=cl>        {{- with $params.subtitle -}}<span class=p>&lt;</span><span class=nt>p</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;single-subtitle animate__animated animate__fadeIn&#34;</span><span class=p>&gt;</span>{{ . |
+</span></span><span class=line><span class=cl>            $.RenderString }}<span class=p>&lt;/</span><span class=nt>p</span><span class=p>&gt;</span>{{- end -}}
+</span></span><span class=line><span class=cl>    <span class=p>&lt;/</span><span class=nt>div</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>    <span class=p>&lt;</span><span class=nt>div</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;devices&#34;</span>  <span class=na>id</span><span class=o>=</span><span class=s>&#34;content&#34;</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>        {{- $optim := slice 
+</span></span><span class=line><span class=cl>            (dict &#34;Process&#34; &#34;resize 800x webp q75&#34; &#34;descriptor&#34; &#34;800w&#34;)
+</span></span><span class=line><span class=cl>            (dict &#34;Process&#34; &#34;resize 1200x webp q75&#34; &#34;descriptor&#34; &#34;1200w&#34;)
+</span></span><span class=line><span class=cl>            (dict &#34;Process&#34; &#34;resize 1600x webp q75&#34; &#34;descriptor&#34; &#34;1600w&#34;)
+</span></span><span class=line><span class=cl>          -}}
+</span></span><span class=line><span class=cl>        {{ range $index, $device := hugo.Data.devices }}
+</span></span><span class=line><span class=cl>        {{- $deviceImage := default &#34;/device/white.webp&#34; $device.image -}}
+</span></span><span class=line><span class=cl>        <span class=p>&lt;</span><span class=nt>div</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;device-item animate__animated animate__fadeIn&#34;</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>            <span class=p>&lt;</span><span class=nt>figure</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;device-image&#34;</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>                {{- dict &#34;Src&#34; $deviceImage &#34;Alt&#34; $device.name &#34;Title&#34; $device.description &#34;Caption&#34; $device.name &#34;Loading&#34; &#34;lazy&#34; &#34;Linked&#34; true &#34;OptimConfig&#34; $optim | partial &#34;plugin/image.html&#34; -}}
+</span></span><span class=line><span class=cl>            <span class=p>&lt;/</span><span class=nt>figure</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>            <span class=p>&lt;</span><span class=nt>div</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;device-info&#34;</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>                {{ if $device.price }}
+</span></span><span class=line><span class=cl>                <span class=p>&lt;</span><span class=nt>div</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;device-price&#34;</span> <span class=na>title</span><span class=o>=</span><span class=s>&#34;首发价 - {{ $device.price}}&#34;</span><span class=p>&gt;</span>{{ $device.price}}<span class=p>&lt;/</span><span class=nt>div</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>                {{ end }}
+</span></span><span class=line><span class=cl>                <span class=p>&lt;</span><span class=nt>div</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;device-title&#34;</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>                    <span class=p>&lt;</span><span class=nt>a</span> <span class=na>href</span><span class=o>=</span><span class=s>&#34;{{ $device.link | safeURL }}&#34;</span>
+</span></span><span class=line><span class=cl>                        <span class=na>class</span><span class=o>=</span><span class=s>&#34;device-link {{ if not $device.link }}disabled{{ end }}&#34;</span><span class=p>&gt;</span>{{ $device.name}} {{ if
+</span></span><span class=line><span class=cl>                        $device.link }}↗{{ end }}<span class=p>&lt;/</span><span class=nt>a</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>                <span class=p>&lt;/</span><span class=nt>div</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>                <span class=p>&lt;</span><span class=nt>p</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;device-description&#34;</span><span class=p>&gt;</span>{{ $device.description }}<span class=p>&lt;/</span><span class=nt>p</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>            <span class=p>&lt;/</span><span class=nt>div</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>        <span class=p>&lt;/</span><span class=nt>div</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>        {{ end }}
+</span></span><span class=line><span class=cl>    <span class=p>&lt;/</span><span class=nt>div</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    {{- /* Content */ -}}
+</span></span><span class=line><span class=cl>    <span class=p>&lt;</span><span class=nt>div</span> <span class=na>class</span><span class=o>=</span><span class=s>&#34;content&#34;</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>        {{- dict &#34;Content&#34; .Content &#34;Ruby&#34; $params.ruby &#34;Fraction&#34; $params.fraction &#34;Fontawesome&#34; $params.fontawesome |
+</span></span><span class=line><span class=cl>        partial &#34;function/content.html&#34; | safeHTML -}}
+</span></span><span class=line><span class=cl>    <span class=p>&lt;/</span><span class=nt>div</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    {{- /* Comment */ -}}
+</span></span><span class=line><span class=cl>    {{- partial &#34;layouts/comment.html&#34; . -}}
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=p>&lt;/</span><span class=nt>article</span><span class=p>&gt;</span>
+</span></span><span class=line><span class=cl>{{ end }}</span></span></code></pre></div><h2 id=css>CSS</h2><div class=highlight title=assest/css/_custom.scss中添加><pre tabindex=0 class=chroma><code class=language-SCSS data-lang=SCSS><span class=line><span class=cl><span class=cm>/* -------------------- 设备页 ------------------- */</span>
+</span></span><span class=line><span class=cl><span class=k>@import</span> <span class=sx>url(&#39;_https://fonts.cdnfonts.com/css/d-din_&#39;)</span><span class=p>;</span>
+</span></span><span class=line><span class=cl><span class=nc>.devices</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>    <span class=na>display</span><span class=o>:</span> <span class=ni>flex</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>flex-wrap</span><span class=o>:</span> <span class=ni>wrap</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>justify-content</span><span class=o>:</span> <span class=ni>left</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>gap</span><span class=o>:</span> <span class=mi>12</span><span class=kt>px</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>margin-top</span><span class=o>:</span> <span class=mi>1</span><span class=kt>rem</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>box-sizing</span><span class=o>:</span> <span class=ni>border-box</span><span class=p>;</span>
+</span></span><span class=line><span class=cl><span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=nc>.device-item</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>    <span class=na>border-radius</span><span class=o>:</span> <span class=mi>6</span><span class=kt>px</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>overflow</span><span class=o>:</span> <span class=ni>hidden</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>box-shadow</span><span class=o>:</span> <span class=mi>0</span> <span class=mi>3</span><span class=kt>px</span> <span class=mi>6</span><span class=kt>px</span> <span class=nf>rgba</span><span class=p>(</span><span class=mi>0</span><span class=o>,</span> <span class=mi>0</span><span class=o>,</span> <span class=mi>0</span><span class=o>,</span> <span class=mi>0</span><span class=mf>.1</span><span class=p>);</span>
+</span></span><span class=line><span class=cl>    <span class=na>flex</span><span class=o>:</span> <span class=mi>0</span> <span class=mi>0</span> <span class=nf>calc</span><span class=p>((</span><span class=mi>100</span><span class=kt>%</span> <span class=o>-</span> <span class=mi>30</span><span class=kt>px</span><span class=p>)</span> <span class=o>/</span> <span class=mi>3</span><span class=p>);</span>
+</span></span><span class=line><span class=cl>    <span class=na>transition</span><span class=o>:</span> <span class=ni>transform</span> <span class=mi>0</span><span class=mf>.3</span><span class=kt>s</span> <span class=ni>ease</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>border</span><span class=o>:</span> <span class=ni>solid</span> <span class=mi>1</span><span class=kt>px</span> <span class=mh>#f0f0f0</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>border-radius</span><span class=o>:</span> <span class=mi>1</span><span class=kt>rem</span><span class=p>;</span>
+</span></span><span class=line><span class=cl><span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=nc>.device-image</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>    <span class=na>height</span><span class=o>:</span> <span class=mi>150</span><span class=kt>px</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=cm>/* 减小高度 */</span>
+</span></span><span class=line><span class=cl>    <span class=na>overflow</span><span class=o>:</span> <span class=ni>hidden</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>margin</span><span class=o>:</span> <span class=mi>0</span><span class=p>;</span>
+</span></span><span class=line><span class=cl><span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=nc>.device-image</span> <span class=nt>img</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>    <span class=na>width</span><span class=o>:</span> <span class=mi>100</span><span class=kt>%</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>height</span><span class=o>:</span> <span class=mi>100</span><span class=kt>%</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>object-fit</span><span class=o>:</span> <span class=ni>cover</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>transition</span><span class=o>:</span> <span class=ni>transform</span> <span class=mi>0</span><span class=mf>.3</span><span class=kt>s</span> <span class=ni>ease</span><span class=p>;</span>
+</span></span><span class=line><span class=cl><span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=nc>.device-item</span><span class=nd>:hover</span> <span class=nc>.device-image</span> <span class=nt>img</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>    <span class=na>transform</span><span class=o>:</span> <span class=nf>scale</span><span class=p>(</span><span class=mi>1</span><span class=mf>.05</span><span class=p>);</span>
+</span></span><span class=line><span class=cl><span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=nc>.device-info</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>    <span class=na>padding</span><span class=o>:</span> <span class=mi>12</span><span class=kt>px</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=na>text-align</span><span class=o>:</span> <span class=ni>left</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>	<span class=nc>.device-price</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>		<span class=na>font-size</span><span class=o>:</span> <span class=mf>.875</span><span class=kt>rem</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>		<span class=na>line-height</span><span class=o>:</span> <span class=mi>1</span><span class=mf>.4</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>		<span class=na>font-family</span><span class=o>:</span> <span class=s1>&#39;D-DIN&#39;</span><span class=o>,</span> <span class=ni>sans-serif</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>	 <span class=p>}</span>
+</span></span><span class=line><span class=cl>	<span class=nc>.device-title</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>	    <span class=na>font-size</span><span class=o>:</span> <span class=mi>1</span><span class=kt>rem</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>	    <span class=na>font-weight</span><span class=o>:</span> <span class=mi>600</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>	    <span class=nt>a</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>	        <span class=k>&amp;</span><span class=nc>.disabled</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>	            <span class=na>pointer-events</span><span class=o>:</span> <span class=ni>none</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>	        <span class=p>}</span>
+</span></span><span class=line><span class=cl>	    <span class=p>}</span>
+</span></span><span class=line><span class=cl>	<span class=p>}</span>
+</span></span><span class=line><span class=cl>    <span class=nt>p</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>        <span class=na>font-size</span><span class=o>:</span> <span class=mi>13</span><span class=kt>px</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>        <span class=na>line-height</span><span class=o>:</span> <span class=mi>1</span><span class=mf>.4</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=p>}</span>
+</span></span><span class=line><span class=cl><span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>@media</span> <span class=n>only</span> <span class=ni>screen</span> <span class=ow>and</span> <span class=p>(</span><span class=na>max-width</span><span class=o>:</span> <span class=mi>760</span><span class=kt>px</span><span class=p>)</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>	<span class=nc>.devices</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>        <span class=na>gap</span><span class=o>:</span> <span class=mi>1</span><span class=kt>rem</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>	<span class=p>}</span>
+</span></span><span class=line><span class=cl>    <span class=nc>.device-item</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>		<span class=na>flex</span><span class=o>:</span> <span class=mi>0</span> <span class=mi>0</span> <span class=nf>calc</span><span class=p>((</span><span class=mi>100</span><span class=kt>%</span> <span class=o>-</span> <span class=mi>1</span><span class=kt>rem</span><span class=o>-</span><span class=mi>4</span><span class=kt>px</span><span class=p>)</span> <span class=o>/</span> <span class=mi>2</span><span class=p>);</span>
+</span></span><span class=line><span class=cl>	    <span class=cm>/* 非常小的屏幕上两列布局 */</span>
+</span></span><span class=line><span class=cl>    <span class=p>}</span>
+</span></span><span class=line><span class=cl><span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>@media</span> <span class=n>only</span> <span class=ni>screen</span> <span class=ow>and</span> <span class=p>(</span><span class=na>max-width</span><span class=o>:</span> <span class=mi>480</span><span class=kt>px</span><span class=p>)</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>	<span class=nc>.device-item</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>        <span class=na>flex</span><span class=o>:</span> <span class=mi>0</span> <span class=mi>0</span> <span class=mi>100</span><span class=kt>%</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>        <span class=cm>/* 非常小的屏幕上两列布局 */</span>
+</span></span><span class=line><span class=cl>        <span class=p>}</span>
+</span></span><span class=line><span class=cl>    <span class=nc>.device-image</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>        <span class=na>height</span><span class=o>:</span> <span class=mi>200</span><span class=kt>px</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=p>}</span>
+</span></span><span class=line><span class=cl><span class=p>}</span></span></span></code></pre></div><h2 id=md>MD</h2><div class=highlight title=content/devices.md><pre tabindex=0 class=chroma><code class=language-yaml data-lang=yaml><span class=line><span class=cl><span class=nn>---</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=nt>title</span><span class=p>:</span><span class=w> </span><span class=l>设备陈列馆</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=nt>subtitle</span><span class=p>:</span><span class=w> </span><span class=l>记录曾经或正在使用过设备</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=nt>layout</span><span class=p>:</span><span class=w> </span><span class=s2>&#34;devices&#34;</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=nn>---</span></span></span></code></pre></div><table><thead><tr><th style=text-align:center>title</th><th style=text-align:center>subtitle</th><th style=text-align:center>layout</th></tr></thead><tbody><tr><td style=text-align:center>标题</td><td style=text-align:center>副标题</td><td style=text-align:center>页面模板</td></tr></tbody></table><p>在该模板内填写内容时会在设备列表下展示的。</p><h2 id=数据格式>数据格式</h2><div class=highlight title=data/devices.yml><pre tabindex=0 class=chroma><code class=language-yaml data-lang=yaml><span class=line><span class=cl>- <span class=nt>name</span><span class=p>:</span><span class=w> </span><span class=l>设备名称</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>  </span><span class=nt>description</span><span class=p>:</span><span class=w> </span><span class=l>设备描述</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>  </span><span class=nt>image</span><span class=p>:</span><span class=w> </span><span class=l>设备图片</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>  </span><span class=nt>link(可选)</span><span class=p>:</span><span class=w> </span><span class=l>设备链接</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>  </span><span class=nt>price(可选)</span><span class=p>:</span><span class=w> </span><span class=l>设备价格</span></span></span></code></pre></div><p><sub>注：可选的意思是加不加都行</sub></p><p>以上配置完成后别忘了把图片放到 static/devices 内。图片的推荐大小比例为 1.5:2，尽量周围留有空白，保证图片完美展示。小点没关系，图片有点击放大功能。</p><a class="link-card is-download" href=device-images/white.webp download=white.webp title=" 展位图下载 "><span class=link-card-body><span class=link-card-name>设备展位图 </span><span class=link-card-desc>展位图下载 </span></span><span class=link-card-icon><img class=icon-download src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM3YxMiIvPjxwYXRoIGQ9Im03IDExIDUgNSA1LTUiLz48cGF0aCBkPSJNNSAyMGgxNCIvPjwvc3ZnPg==" alt loading=lazy no-view></span></a><h2 id=参考文章>参考文章</h2><ol><li><a href=# class="link-ext link-guard" data-lge=aHR0cHM6Ly93d3cuZWFsbGlvbi5jb20vZ29vZHMv data-domain=www.eallion.com rel="noopener nofollow">好物beta</a></li><li><a href=# class="link-ext link-guard" data-lge=aHR0cHM6Ly9ibG9nLnpoaGVvLmNvbS9lcXVpcG1lbnQv data-domain=blog.zhheo.com rel="noopener nofollow">我的装备 | 张洪Heo</a></li><li><a href=# class="link-ext link-guard" data-lge="aHR0cHM6Ly93d3cuY2RuZm9udHMuY29tL2QtZGluLmZvbnQ/X19jZl9jaGxfcnRfdGs9bnpvUlNTdEJmTXlwTjQ3aXNONjFlTVdhd05lSGN5OC5Db3BHT2d1ajF4WS0xNzQzMDgxMTMzLTEuMC4xLjEtNjlMbGZhWmhGMEQ0MndwME95R3EwU0xlZ0p3blFkTGR4aW52cGFoUVJiWQ==" data-domain=www.cdnfonts.com rel="noopener nofollow">DIN- CDNFont</a></li><li><a href=# class="link-ext link-guard" data-lge=aHR0cHM6Ly93d3cuZGVlcHNlZWsuY29t data-domain=www.deepseek.com rel="noopener nofollow">Deepseek</a></li></ol></div><div class=post-tags><a href=/tags/hugo/>#Hugo</a><a href=/tags/blog/>#Blog</a><a href=/tags/fixit/>#Fixit</a></div></article><section class=post-comments id=comments><h2 class=comments-title>评论</h2><div id=waline></div><script type=module>
+    import { init } from 'https://unpkg.com/@waline/client@v3/dist/waline.js';
+    init({
+      el: '#waline',
+      serverURL: "https://waline.toastbubble.top",
+      dark: 'html[data-theme="dark"]',
+      ...{"emoji":["https://gcore.jsdelivr.net/gh/norevi/waline-blobcatemojis@1.0/blobs","https://gcore.jsdelivr.net/gh/norevi/blob-emoji-for-waline@2.0/blobs-gif","https://gcore.jsdelivr.net/gh/walinejs/emojis@1.4.0/tieba/","https://gcore.jsdelivr.net/gh/walinejs/emojis@1.4.0/coolapk/"],"highlighter":true,"imageUploader":false,"login":"enable","meta":["nick","mail","link"],"pageSize":10,"pageview":true,"reaction":["/webp/partying_face.webp","/webp/bottle_with_popping_cork.webp","/webp/hot_beverage.webp","/webp/rolling_on_the_floor_laughing.webp","/webp/Zzz.webp"],"recaptchaV3Key":"","requiredMeta":[],"search":false,"texRenderer":true,"turnstileKey":"0x4AAAAAABC-42LmAC5dyGqv","wordLimit":""},
+    });
+  </script></section><nav class=post-nav aria-label=上下篇><a class="post-nav-item prev" href=/posts/nyzk0nu/><span class=dir>← 上一篇</span>
+<span class=ttl>增加跳转中间页</span>
+</a><a class="post-nav-item next" href=/posts/9avfttm/><span class=dir>下一篇 →</span>
+<span class=ttl>我的第一部手机</span></a></nav></div></main><footer><div class=foot-inner><span class=foot-copy>© 2025–2026
+吐司气泡
+<a class=cc-license href=https://creativecommons.org/licenses/by-nc-nd/4.0/ rel="license noopener" target=_blank aria-label="知识共享署名-非商业性使用-禁止演绎 4.0 国际许可协议"><svg viewBox="0 0 102 24" role="img" aria-hidden="true"><g fill="currentColor"><circle cx="13" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="13" y="16.3" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9.5" font-weight="700" fill="currentColor">CC</text><circle cx="38" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="38" cy="7.4" r="2.1" fill="currentColor"/><path d="M34.7 18.2v-3.3c0-1.9 1.5-3.3 3.3-3.3s3.3 1.4 3.3 3.3v3.3z" fill="currentColor"/><circle cx="63" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="63" y="16" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="currentColor">$</text><line x1="58.6" y1="4.6" x2="67.4" y2="19.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="88" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="83.4" y1="9.6" x2="92.6" y2="9.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><line x1="83.4" y1="14.4" x2="92.6" y2="14.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></g></svg></a></span><div class=foot-links><a href=/index.xml>RSS</a>
+<a href=https://www.travellings.cn/go.html target=_blank rel=noopener title=开往-友链接力>开往</a></div></div></footer><div class=float-btn-stack><div class=toc-pop id=tocPop><div class=toc-pop-title>On this page</div><div class=toc-pop-list id=tocPopList></div></div><button class="float-btn float-btn-toc" id=tocBtn aria-label=展开目录 aria-expanded=false>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+</button>
+<button class="float-btn float-btn-comment" id=commentBtn aria-label=跳转到评论>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+</button>
+<button class="float-btn float-btn-top" id=topBtn aria-label=返回顶部>
+<svg class="ring" viewBox="0 0 42 42" aria-hidden="true"><circle class="ring-bg" cx="21" cy="21" r="19"/><circle class="ring-fg" cx="21" cy="21" r="19"/></svg>
+<svg class="float-btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div><script src=/js/fuse.min.220934f576134b0466d99f786ce21b13f87d319b1e9ae633c55e68f6f41c3c9d.js integrity="sha256-Igk09XYTSwRm2Z94bOIbE/h9MZsemuYzxV5o9vQcPJ0=" defer></script><script src=/js/view-image.min.17aad6c9f94b8245cae3fad1abf64dd9cb1027dcf003b23879df6a185a2891f9.js integrity="sha256-F6rWyflLgkXK4/rRq/ZN2csQJ9zwA7I4ed9qGFookfk=" defer></script><script src=/js/main.min.c697ed84ea8dafe976617cdb2ddbc47a4d69379fa635ae69548e16322ebb7c55.js integrity="sha256-xpfthOqNr+l2YXzbLdvEek1pN5+mNa5pVI4WMi67fFU=" defer></script><script>window.SEARCH_INDEX_URL="/search.json",window.SEARCH_CONFIG={threshold:.35,limit:12,minMatchCharLength:1,weights:{title:.5,summary:.25,content:.2,tag:.05}},window.LINK_GUARD_CONFIG={title:"即将离开本站",message:"你将跳转到外部网站：{host}，是否继续？",confirmText:"继续访问",cancelText:"取消"}</script><script>(function(){var t={base:"https://gcore.jsdelivr.net/gh/DellZHackintosh/msemoji@1.1.2/src/",ext:".svg",folder:"Color"};function e(){window.msemoji&&msemoji.parse(document.body,t)}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",e):e(),window.addEventListener("load",function(){setTimeout(e,1500)})})()</script></body></html>
